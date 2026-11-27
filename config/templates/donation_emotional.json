@@ -1,0 +1,48 @@
+{
+  "template_name": "donation_emotional",
+  "target_duration_sec": 28,
+  "max_duration_sec": 90,
+  "hook_styles": [
+    "question",
+    "shocking-fact-from-facts-file",
+    "before/after"
+  ],
+  "sections": [
+    {
+      "name": "HOOK",
+      "start_sec": 0,
+      "end_sec": 3,
+      "purpose": "Strongest emotional shot + big question or statement text"
+    },
+    {
+      "name": "PROBLEM",
+      "start_sec": 3,
+      "end_sec": 9,
+      "purpose": "The need, shown not told"
+    },
+    {
+      "name": "EMOTION",
+      "start_sec": 9,
+      "end_sec": 16,
+      "purpose": "Human moment, face, reaction (respecting consent rules)"
+    },
+    {
+      "name": "SOLUTION",
+      "start_sec": 16,
+      "end_sec": 22,
+      "purpose": "What Your NGO does about it"
+    },
+    {
+      "name": "IMPACT",
+      "start_sec": 22,
+      "end_sec": 27,
+      "purpose": "What a donation achieves, using only verified facts"
+    },
+    {
+      "name": "CTA",
+      "start_sec": 27,
+      "end_sec": 30,
+      "purpose": "Donate / Share / Follow, link in bio"
+    }
+  ]
+}

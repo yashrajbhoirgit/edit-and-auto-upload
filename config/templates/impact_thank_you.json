@@ -1,0 +1,48 @@
+{
+  "template_name": "impact_thank_you",
+  "target_duration_sec": 22,
+  "max_duration_sec": 90,
+  "hook_styles": [
+    "question",
+    "shocking-fact-from-facts-file",
+    "before/after"
+  ],
+  "sections": [
+    {
+      "name": "HOOK",
+      "start_sec": 0,
+      "end_sec": 3,
+      "purpose": "Warm gratitude opening: 'Look what your kindness made possible'"
+    },
+    {
+      "name": "PROBLEM",
+      "start_sec": 3,
+      "end_sec": 7,
+      "purpose": "Brief reminder of the challenge before support arrived"
+    },
+    {
+      "name": "EMOTION",
+      "start_sec": 7,
+      "end_sec": 12,
+      "purpose": "Genuine human smile/moment of relief (respecting consent rules)"
+    },
+    {
+      "name": "SOLUTION",
+      "start_sec": 12,
+      "end_sec": 16,
+      "purpose": "How volunteers and donors delivered help together"
+    },
+    {
+      "name": "IMPACT",
+      "start_sec": 16,
+      "end_sec": 19,
+      "purpose": "Verified community outcome without invented numbers"
+    },
+    {
+      "name": "CTA",
+      "start_sec": 19,
+      "end_sec": 22,
+      "purpose": "Thank you for standing with Your NGO | Link in bio"
+    }
+  ]
+}

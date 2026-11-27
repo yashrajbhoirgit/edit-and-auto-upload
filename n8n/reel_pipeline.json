@@ -1,0 +1,98 @@
+{
+  "name": "Your NGO - Auto NGO Reel Pipeline (READY.txt Trigger)",
+  "nodes": [
+    {
+      "parameters": {
+        "triggerOn": "folder",
+        "path": "c:/Users/yashr/all project/rea(mod)/ngo-reel-editor/input_videos",
+        "events": ["add"],
+        "options": {}
+      },
+      "id": "local-watch-trigger",
+      "name": "Watch input_videos Subfolders",
+      "type": "n8n-nodes-base.localFileTrigger",
+      "typeVersion": 1,
+      "position": [180, 260]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{ $json.path.toLowerCase().endsWith('ready.txt') && !$json.path.toLowerCase().includes('ngo_done') }}",
+              "value2": true
+            }
+          ]
+        }
+      },
+      "id": "only-ready-txt",
+      "name": "Only Trigger on READY.txt",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [400, 260]
+    },
+    {
+      "parameters": {
+        "jsCode": "const path = require('path');\nconst p = $input.first().json.path;\nconst folder = path.dirname(p);\nreturn [{ json: { folder } }];"
+      },
+      "id": "get-subfolder",
+      "name": "Get Subfolder Path",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [620, 240]
+    },
+    {
+      "parameters": {
+        "command": "python \"c:/Users/yashr/all project/rea(mod)/ngo-reel-editor/scripts/build_event_montage.py\" --folder \"{{$json.folder}}\" --move-to-done"
+      },
+      "id": "run-python-pipeline",
+      "name": "Build Reel & Move to NGO_Done",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [860, 240],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000
+    }
+  ],
+  "connections": {
+    "Watch input_videos Subfolders": {
+      "main": [
+        [
+          {
+            "node": "Only Trigger on READY.txt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Only Trigger on READY.txt": {
+      "main": [
+        [
+          {
+            "node": "Get Subfolder Path",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Get Subfolder Path": {
+      "main": [
+        [
+          {
+            "node": "Build Reel & Move to NGO_Done",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

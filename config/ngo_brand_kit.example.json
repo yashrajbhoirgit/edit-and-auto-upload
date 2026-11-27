@@ -1,0 +1,25 @@
+{
+  "ngo_name_en": "Your NGO Name",
+  "ngo_name_hi": "आपकी संस्था",
+  "logo_path": "assets/brand/logo_circle.png",
+  "donation_link": "https://your-ngo-website.org/",
+  "social_handles": {
+    "instagram": "@your_ngo_handle",
+    "website": "https://your-ngo-website.org/"
+  },
+  "color_palette": {
+    "primary_bg": "#141826",
+    "accent": "#F59E0B",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#FDE68A"
+  },
+  "fonts": {
+    "devanagari": "Noto Sans Devanagari",
+    "latin": "Poppins"
+  },
+  "standard_ctas": {
+    "en": "Donate via link in bio | @your_ngo_handle",
+    "hi": "लिंक बायो में | @your_ngo_handle",
+    "outro_line": "Donate: link in bio | @your_ngo_handle"
+  }
+}

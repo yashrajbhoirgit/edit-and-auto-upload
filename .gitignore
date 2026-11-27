@@ -1,0 +1,30 @@
+# Secrets & Credentials (NEVER commit)
+.env
+*.env
+!.env.example
+config/*client_secret*.json
+config/*token*.json
+*.log
+
+# Private NGO Brand Kit, Facts, Overrides & Logos (keep local only)
+config/ngo_brand_kit.json
+config/ngo_facts.json
+config/speech_override.json
+assets/ngo logo.jpg
+assets/logo.png
+assets/brand/
+
+# Heavy Media & Runtime Folders
+input_videos/
+work/
+output_reels/
+logs/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.pyc

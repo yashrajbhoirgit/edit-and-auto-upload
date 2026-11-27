@@ -1,0 +1,43 @@
+{
+  "template_name": "volunteer_pov",
+  "target_duration_sec": 18,
+  "max_duration_sec": 90,
+  "music_style": "Calm indie Indian lo-fi / acoustic or warm conversational Hinglish voiceover + ambient ground sound",
+  "hook_styles": [
+    "pov-ground-worker",
+    "behind-the-scenes",
+    "question"
+  ],
+  "sections": [
+    {
+      "name": "HOOK",
+      "start_sec": 0,
+      "end_sec": 3,
+      "purpose": "POV opening: e.g. 'POV: You spent a morning with Your NGO volunteers on the ground'"
+    },
+    {
+      "name": "PREP",
+      "start_sec": 3,
+      "end_sec": 7,
+      "purpose": "Packing kits, travelling to the community, team prep"
+    },
+    {
+      "name": "EMOTION",
+      "start_sec": 7,
+      "end_sec": 12,
+      "purpose": "Candid warm interactions and human connection (respecting consent_verified)"
+    },
+    {
+      "name": "IMPACT",
+      "start_sec": 12,
+      "end_sec": 15,
+      "purpose": "Dignified result of the drive using only verified facts"
+    },
+    {
+      "name": "CTA",
+      "start_sec": 15,
+      "end_sec": 18,
+      "purpose": "Want to join or support our next drive? Link in bio"
+    }
+  ]
+}

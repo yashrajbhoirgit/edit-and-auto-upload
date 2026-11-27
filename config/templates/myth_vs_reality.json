@@ -1,0 +1,37 @@
+{
+  "template_name": "myth_vs_reality",
+  "target_duration_sec": 12,
+  "max_duration_sec": 90,
+  "music_style": "Trending instrumental / emotional beat drop aligned with the Reality transition",
+  "hook_styles": [
+    "myth-buster",
+    "shocking-fact-from-facts-file",
+    "question"
+  ],
+  "sections": [
+    {
+      "name": "HOOK",
+      "start_sec": 0,
+      "end_sec": 3,
+      "purpose": "Bold Myth statement: 'Myth: Small donations do not make a real difference'"
+    },
+    {
+      "name": "TRANSITION",
+      "start_sec": 3,
+      "end_sec": 6,
+      "purpose": "Fast beat-synced montage of on-ground relief, education, and community work"
+    },
+    {
+      "name": "REALITY",
+      "start_sec": 6,
+      "end_sec": 10,
+      "purpose": "Reality overlay showing verified grassroots impact"
+    },
+    {
+      "name": "CTA",
+      "start_sec": 10,
+      "end_sec": 12,
+      "purpose": "Save & Share | Support Your NGO via link in bio"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ngo_name": "Your NGO Name",
+  "website": "https://your-ngo-website.org/",
+  "location": "India",
+  "mission": "Empowering communities through education, healthcare, and relief support.",
+  "focus_areas": [
+    "Child education and school kits",
+    "Food, nutrition, and relief drives",
+    "Community health awareness"
+  ],
+  "verified_facts": [
+    "Add only verified facts about your NGO here."
+  ],
+  "cta_default": "Donate via link in bio"
+}

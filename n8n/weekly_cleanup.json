@@ -1,0 +1,53 @@
+{
+  "name": "Your NGO - Weekly NGO_Done Cleanup",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [0],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "weekly-schedule",
+      "name": "Every Sunday 9 AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 260]
+    },
+    {
+      "parameters": {
+        "command": "python \"c:/Users/yashr/all project/rea(mod)/ngo-reel-editor/scripts/cleanup_ngo_done.py\""
+      },
+      "id": "run-cleanup-script",
+      "name": "Run Safe NGO_Done Cleanup",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [480, 260],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000
+    }
+  ],
+  "connections": {
+    "Every Sunday 9 AM": {
+      "main": [
+        [
+          {
+            "node": "Run Safe NGO_Done Cleanup",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
